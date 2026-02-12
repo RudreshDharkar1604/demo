@@ -1,0 +1,14 @@
+<div>
+    <!-- this is 2 way data binding means data comes from ts to html and html input updates it and send to ts -->
+    <h1>The email is {{email}} </h1>
+<input #emailInput type="text" class="my-4 p-2 border" />
+<!-- here we used #emailInput  is termed as template reference variable it tells the angular comp that this  is email field for this input field -->
+
+<button class="bg-blue-400 text-white border-2"  (click)="setEmail(emailInput.value)">Set Email</button>
+</div>
+<div class="border-2 p-2 m-4 ">
+    <h1>The name is {{ name}} </h1>
+<input [(ngModel)]="name" name="name" type="text" class="my-4 p-2 border" />
+
+<!-- <button class="bg-blue-400 text-white border-2"  (click)="setEmail(emailInput.value)">Set Email</button> -->
+</div>
